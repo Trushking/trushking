@@ -53,7 +53,7 @@ Annotated examples of early attention loss on two individuals, four channels, vi
 **9. Source**
 International Laboratory for the Study of Consciousness and Attention Defragmentation #WFS (World Family of Saints). Charitable Foundation "WORLD FAMILY OF SAINTS" (OGRN: 1262200000963).
 
-**10.Details**
+**10. Details**
 Full description of the model, terms, protocols, and glossary — in the laboratory's works:
 - "Action Under Uncertainty: the #WFS Technology for Those Who Make Decisions" —  https://doi.org/10.5281/zenodo.23957656
 - INFORMATION-COHERENCE MODEL (ICM): Phenomenological Description of Consciousness as an Order Parameter Managing Biosystem Entropy through Attention Coherence, with Experimental Verification of Biobehavioral Synchronism https://doi.org/10.5281/zenodo.23011857 
