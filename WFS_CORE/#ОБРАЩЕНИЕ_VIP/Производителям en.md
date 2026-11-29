@@ -32,28 +32,28 @@ Two individuals with a sustained calm state, instrumentally confirmed: physiolog
 **4. Four observation channels**
 The same event is visible through four channels:
 
-· **5. Instruments.** Pulse, heart rhythm, skin conductance, cortisol. Dynamics are important: conductance began to rise with a still steady pulse — this is an early sign; conductance rose against the background of an already elevated pulse — this is unfolded stress.
+· **Instruments.** Pulse, heart rhythm, skin conductance, cortisol. Dynamics are important: conductance began to rise with a still steady pulse — this is an early sign; conductance rose against the background of an already elevated pulse — this is unfolded stress.
 · **Speech (text).** Jumping from topic to topic, superfluous clarifications, defensive words in the absence of fact, imperative tone without basis, loss of meaning.
 · **Voice.** Unexplained acceleration, ragged rhythm, absence of a pause before an answer, interrogative intonation in a statement, filler words.
 · **Body (video).** Clenched jaw, raised shoulders, closed posture, shallow chest breathing, cold hands, feet not on the floor.
 
 All four channels show one thing: where the person can still stop and return, and where the person can no longer do so.
 
-**6. Value proposition**
+**5. Value proposition**
 Currently, the device reports trouble when the trouble has already occurred. The annotation allows for earlier detection — hours in advance, not seconds (prediction, requires verification on the sensor). At the moment when uncertainty only appears, when defense only begins, the person can still return to facts. A short question "what is the current task?" returns attention to the present before stress unfolds.
 
 This is assistance to those who wish to manage their own state: maintain calmness, clarity, see facts rather than a tunnel. The calm state provides dilated vessels, full brain nutrition, clarity, and joy. This is the consequence. The cause is attention in the present.
 
-**7. Scientific basis**
+**6. Scientific basis**
 Based on a model that describes attention as a parameter governing internal order. The model is published, verifiable, with an equation and a threshold. Where there is a fact — "fact" is written. Where there is a model — a "model" mark. Where there is a prediction — the word "prediction" is used. This distinction is maintained throughout the text.
 
-**8. Data to be transferred**
+**7. Data to be transferred**
 Annotated examples of early attention loss on two individuals, four channels, visual comparison of "early sign / unfolded stress" on a single signal, general characteristics for ordinary people. The carrier is available. The annotation is available. The manufacturer needs to apply this annotation to the sensor. The sensor is available. The annotation is not.
 
-**9. Source**
+**8. Source**
 International Laboratory for the Study of Consciousness and Attention Defragmentation #WFS (World Family of Saints). Charitable Foundation "WORLD FAMILY OF SAINTS" (OGRN: 1262200000963).
 
-**10. Details**
+**9. Details**
 Full description of the model, terms, protocols, and glossary — in the laboratory's works:
 - "Action Under Uncertainty: the #WFS Technology for Those Who Make Decisions" —  https://doi.org/10.5281/zenodo.23957656
 - INFORMATION-COHERENCE MODEL (ICM): Phenomenological Description of Consciousness as an Order Parameter Managing Biosystem Entropy through Attention Coherence, with Experimental Verification of Biobehavioral Synchronism https://doi.org/10.5281/zenodo.23011857 
