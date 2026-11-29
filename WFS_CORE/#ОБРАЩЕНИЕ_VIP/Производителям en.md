@@ -12,6 +12,7 @@
 ### 👤 Блок с обращением (Greeting):
 **Dear Management of [Company Name],** *(или: Dear Wearable Device Manufacturer,)*
 
+**Dear friends!**
 ---
 
 ### 📄 ТЕКСТ ПИСЬМА (English Translation)
