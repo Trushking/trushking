@@ -55,9 +55,9 @@ International Laboratory for the Study of Consciousness and Attention Defragment
 
 **Details**
 Full description of the model, terms, protocols, and glossary — in the laboratory's works:
-- "Action Under Uncertainty: the #WFS Technology for Those Who Make Decisions" — [https://preprints.ru/article/5182](https://zenodo.org/records/23957656) https://doi.org/10.5281/zenodo.23957656
-- INFORMATION-COHERENCE MODEL (ICM): Phenomenological Description of Consciousness as an Order Parameter Managing Biosystem Entropy through Attention Coherence, with Experimental Verification of Biobehavioral Synchronism [https://preprints.ru/article/4808 https://doi.org/10.24108/preprints-3116504 ](https://zenodo.org/records/23011857) https://doi.org/10.5281/zenodo.23011857 
-- INTERDISCIPLINARY LABOR "WFS REGENERATION: A SYSTEMIC MODEL OF RESTORATION" [https://doi.org/10.24108/preprints-3116987 https://preprints.ru/article/5291](https://zenodo.org/records/24089773) https://doi.org/10.5281/zenodo.24089773 
+- "Action Under Uncertainty: the #WFS Technology for Those Who Make Decisions" —  https://doi.org/10.5281/zenodo.23957656
+- INFORMATION-COHERENCE MODEL (ICM): Phenomenological Description of Consciousness as an Order Parameter Managing Biosystem Entropy through Attention Coherence, with Experimental Verification of Biobehavioral Synchronism https://doi.org/10.5281/zenodo.23011857 
+- INTERDISCIPLINARY LABOR "WFS REGENERATION: A SYSTEMIC MODEL OF RESTORATION" https://doi.org/10.5281/zenodo.24089773 
 
 
 ---
