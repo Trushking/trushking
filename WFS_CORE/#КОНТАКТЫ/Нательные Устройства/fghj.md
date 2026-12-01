@@ -15,9 +15,13 @@ This is assistance to those who wish to manage their own state: maintain calmnes
 7. Data to be transferred Annotated examples of early attention loss on two individuals, four channels, visual comparison of "early sign / unfolded stress" on a single signal, general characteristics for ordinary people. The carrier is available. The annotation is available. The manufacturer needs to apply this annotation to the sensor. The sensor is available. The annotation is not.
 8. Source International Laboratory for the Study of Consciousness and Attention Defragmentation #WFS (World Family of Saints). Charitable Foundation "WORLD FAMILY OF SAINTS" (OGRN: 1262200000963).
 9. Details Full description of the model, terms, protocols, and glossary — in the laboratory's works:
+
 •	"Action Under Uncertainty: the #WFS Technology for Those Who Make Decisions"  https://doi.org/10.5281/zenodo.23957656
+
 •	INFORMATION-COHERENCE MODEL (ICM): Phenomenological Description of Consciousness as an Order Parameter Managing Biosystem Entropy through Attention Coherence, with Experimental Verification of Biobehavioral Synchronism https://doi.org/10.5281/zenodo.23011857
+
 •	INTERDISCIPLINARY LABOR "WFS REGENERATION: A SYSTEMIC MODEL OF RESTORATION" https://doi.org/10.5281/zenodo.24089773
+
 ---------
 
 Best regards,
