@@ -9,7 +9,6 @@
 ## Статьи
 
 [**АКТ О ПЕРЕДАЧЕ ПРЕЕМСТВЕННОСТИ В ТРАДИЦИИ НАВНАТХ-САМПРАДАЯ (#WFS)**](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/spiritual/2026/12-04.md)
-
 [**За пределами успеха: приглашение к переживанию своей божественности**](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/spiritual/2026/12-07.md) 
 
 ## Контакты
