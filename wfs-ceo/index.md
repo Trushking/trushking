@@ -20,6 +20,6 @@ International research laboratory for consciousness studies and attention defrag
 
 ## Contacts
 
-E-mail: wfstrushking@gmail.com, bfwss@mail.ru  
+E-mail: wfstrushking@gmail.com 
 
-Website: wfs.ceo
+
