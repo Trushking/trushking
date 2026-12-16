@@ -18,6 +18,6 @@
 
 ## Контакты
 
-E-mail: wfstrushking@gmail.com, bfwss@mail.ru
+E-mail: wfstrushking@gmail.com
 
 Сайт: wfs.ceo
