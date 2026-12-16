@@ -16,7 +16,7 @@ International research laboratory for consciousness studies and attention defrag
 
 ## Русская версия
 
-- [Главная](ru/index.md)
+- [Главная страница](ru/index.md)
 
 ## Contacts
 
