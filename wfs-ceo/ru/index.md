@@ -20,4 +20,3 @@
 
 E-mail: wfstrushking@gmail.com
 
-Сайт: wfs.ceo
