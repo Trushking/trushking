@@ -11,8 +11,10 @@
 
 Пригожин (диссипативные структуры), Ландау (фазовые переходы), информационная дивергенция.
 
-[СТРАУСИЗМ: ЯВЛЕНИЕ ПРИОБРЕТЁННОГО ИЗБЕГАНИЯ. ГИПОТЕЗА #WFS И ЕЁ ПРОВЕРКА ПО НЕЗАВИСИМОЙ ИССЛЕДОВАТЕЛЬСКОЙ БАЗЕ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-16.md)
-[ЦИВИЛИЗАЦИЯ В РЕЖИМЕ ВЫЖИВАНИЯ: ДИАГНОЗ И ИНСТРУМЕНТ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-17.md)
+# 2026 РХ:
+
+1. [СТРАУСИЗМ: ЯВЛЕНИЕ ПРИОБРЕТЁННОГО ИЗБЕГАНИЯ. ГИПОТЕЗА #WFS И ЕЁ ПРОВЕРКА ПО НЕЗАВИСИМОЙ ИССЛЕДОВАТЕЛЬСКОЙ БАЗЕ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-16.md)
+2. [ЦИВИЛИЗАЦИЯ В РЕЖИМЕ ВЫЖИВАНИЯ: ДИАГНОЗ И ИНСТРУМЕНТ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-17.md)
 
 ## Контакты
 
