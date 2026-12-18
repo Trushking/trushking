@@ -20,3 +20,5 @@
 ## Контакты
 
 E-mail: wfstrushking@gmail.com
+
+[Главная страница](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/index.md)
