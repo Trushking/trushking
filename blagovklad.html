@@ -164,10 +164,22 @@
 </div>
 
 <footer>
-  #WFS благодарит каждого мецената за поддержку. Добро возвращается.
+  <div>#WFS благодарит каждого мецената за поддержку. Добро возвращается.</div>
+  <div class="copyright">&copy; 2026 Благотворительный фонд &laquo;ВСЕМИРНАЯ СЕМЬЯ СВЯТЫХ&raquo; (#ВСС). Все права защищены. Наименование #WFS (WORLDWIDE FAMILY OF SAINTS / ВСЕМИРНАЯ СЕМЬЯ СВЯТЫХ) охраняется правообладателем.</div>
 </footer>
 
-  © 2026 #WFS / #ВСС "ВСЕМИРНАЯ СЕМЬЯ СВЯТЫХ" Все права защищены
-
+</div>
+<script>
+function copyText(el) {
+  var text = el.innerText.trim();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text);
+  } else {
+    var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    document.execCommand('copy'); s.removeAllRanges();
+  }
+}
+</script>
 </body>
 </html>
