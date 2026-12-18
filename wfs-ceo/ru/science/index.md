@@ -15,6 +15,7 @@
 
 1. [СТРАУСИЗМ: ЯВЛЕНИЕ ПРИОБРЕТЁННОГО ИЗБЕГАНИЯ. ГИПОТЕЗА #WFS И ЕЁ ПРОВЕРКА ПО НЕЗАВИСИМОЙ ИССЛЕДОВАТЕЛЬСКОЙ БАЗЕ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-16.md)
 2. [ЦИВИЛИЗАЦИЯ В РЕЖИМЕ ВЫЖИВАНИЯ: ДИАГНОЗ И ИНСТРУМЕНТ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-17.md)
+3. [СУГГЕСТИЯ И ПЕРЕДАЧА СОСТОЯНИЯ: ТРИ ПРОЦЕССА И ИХ ЭНЕРГОЁМКОСТЬ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-18.md)
 
 ## Контакты
 
