@@ -14,7 +14,7 @@
 
 ## О #WFS
 
-- [О #WFS](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/about_%23wfs.md)
+- [О #WFS](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/about_wfs.md)
 
 ## Контакты
 
