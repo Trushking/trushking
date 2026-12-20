@@ -24,3 +24,6 @@ E-mail: wfstrushking@gmail.com
 
 [Ваш вклад в помощь и поддержку Святых и тех, кто стремится стать Святым](https://trushking.github.io/trushking/blagovklad.html)
 
+[Главная страница](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/index.md)
+
+©2026 #WFS, Благотворительный фонд «ВСЕМИРНАЯ СЕМЬЯ СВЯТЫХ», ОГРН: 1262200000963
