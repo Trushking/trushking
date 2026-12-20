@@ -330,5 +330,5 @@ Contacts:
 
 BF VSS, #WFS Laboratory
 
-E-mail: wfstrushking@gmail.com, bfwss@mail.ru
+E-mail: wfstrushking@gmail.com
 
