@@ -14,10 +14,10 @@ International research laboratory for consciousness studies and attention defrag
 
 ## Manifesto
 
-- [About #WFS](https://github.com/Trushking/trushking/blob/main/wfs-ceo/en/about_%23wfs.md)
+- [About #WFS](https://github.com/Trushking/trushking/blob/main/wfs-ceo/en/about_wfs.md)
 
 ## Contacts
 
-E-mail: wfstrushking@gmail.com, bfwss@mail.ru
+E-mail: wfstrushking@gmail.com
 
-Website: wfs.ceo
+
