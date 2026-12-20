@@ -1,12 +1,8 @@
-**About #WFS**
+## About #WFS
 
 **#WFS — WORLD FAMILY OF SAINTS.** An international research laboratory for the study of consciousness and attention defragmentation. The official representative in Russia is the Charitable Foundation "World Family of Saints" (CF WFS).
 
 <img width="720" height="411" alt="2  Символ ВСС" src="https://github.com/user-attachments/assets/9b7705ad-ce09-47e7-9237-9e749f11538b" />
-
-## About #WFS
-
-<img width="720" height="411" alt="2 VSS Symbol" src="https://github.com/user-attachments/assets/c8f7bfa9-f0ca-4b07-966a-1df41781300e" />
 
 ## The International Laboratory for the Study of Consciousness and Attention Defragmentation — **#WFS — WORLD FAMILY OF SAINTS.**
 
