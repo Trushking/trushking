@@ -332,6 +332,6 @@
 
 **Контакты:**
 БФ ВСС, лаборатория #WFS
-E-mail: wfstrushking@gmail.com, bfwss@mail.ru
+E-mail: wfstrushking@gmail.com
 
 
