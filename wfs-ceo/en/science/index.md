@@ -11,6 +11,9 @@ The Information-Coherent Model (ICM) is a theory describing consciousness as an 
 
 Prigogine (dissipative structures), Landau (phase transitions), information divergence.
 
+## 2026 РХ:
+
+
 ## Contact
 
 E-mail: wfstrushking@gmail.com
