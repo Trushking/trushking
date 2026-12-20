@@ -50,9 +50,9 @@ A 30-day pilot, one operator, one model. Before/after metrics. Results are publi
 
 ## Contacts
 
-wfstrushking@gmail.com.
+wfstrushking@gmail.com
 
-[Home page](https://github.com/Trushking/trushking/tree/main/wfs-ceo/en). 
+[Home page](https://github.com/Trushking/trushking/tree/main/wfs-ceo/en)
 
 | Abbreviation | Expansion |
 |------------|-------------|
