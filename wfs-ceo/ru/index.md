@@ -11,6 +11,7 @@
 - [ИИ-сектор](ai/index.md)
 - [Наука (ICM)](science/index.md)
 - [Духовный сектор](spiritual/index.md)
+- [Манифест](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/manifesto.md)
 
 ## О #WFS
 
