@@ -1,12 +1,10 @@
 ## About #WFS
 
-**#WFS — WORLD FAMILY OF SAINTS.** An international research laboratory for the study of consciousness and attention defragmentation. The official representative in Russia is the Charitable Foundation "World Family of Saints" (CF WFS).
+## The International Laboratory for the Study of Consciousness and Attention Defragmentation — **#WFS — WORLD FAMILY OF SAINTS.**
 
 <img width="720" height="411" alt="2  Символ ВСС" src="https://github.com/user-attachments/assets/9b7705ad-ce09-47e7-9237-9e749f11538b" />
 
-## The International Laboratory for the Study of Consciousness and Attention Defragmentation — **#WFS — WORLD FAMILY OF SAINTS.**
-
-The governing structure is a spiritual society proclaiming the divine design of being and the axiomatics of abundance. In each jurisdiction, a legal entity is registered to represent the movement within the local culture and traditions. The official representative in the Russian Federation is the Charitable Foundation "WORLD FAMILY OF SAINTS" (WFS Foundation), PSRN: 1262200000963.
+The governing structure is a spiritual society proclaiming the divine design of being and the axiomatics of abundance. In each jurisdiction, a legal entity is registered that represents this movement within the context of local culture and traditions. The official representative in the Russian Federation is the Charitable Foundation "WORLD FAMILY OF SAINTS" (WFS Foundation), PSRN: 1262200000963.
 
 **What is studied.** The deficit of presence. A state in which the subject is physically present while attentional coherence drops to 5%. Fragmented attention extends to all people: the subject of distinction is each individual's share of time spent present in reality. According to experience-sampling data across 2,250 participants (Killingsworth & Gilbert, Science, 2010), the mind is absent from the present moment in 46.9% of waking time; independently obtained figures fall within 30–50% (Kane et al., 2007; reviews 2018–2025). This estimate serves as a lower bound: the measurements were taken in everyday settings by self-report, and the instrument itself was built by researchers whose own presence covers at most half of their waking hours. Deep levels of detachment — background noise, the processing of entropic information about recent events, reactive action under load — drop out of self-report, since objective registration requires a continuous return of attention to the research question. The stress branch was excluded from the sample. Under load, attention dissolves into archetypal noise, action becomes reactive, and instructions vanish from working memory at the very moment they are needed (Kahneman, 2011; Goleman, 1995); the errors are paid for afterwards — in the debriefing. Combining the two branches yields the laboratory's estimate: presence occupies roughly 5% of waking time [MODEL]; the rest of attention is occupied by the past, the future, and the processing of recent entropic data. Over eight working hours, the body is present at its post — the person, half the time. This is measurable and correctable: #WFS protocols move attention into a coherent state that holds its effect in environments of maximum density. The state is correctable in every subject — ancient indications of fullness and presence have received a modern form of realization: protocols, instruments, metrics, and a rendering into a language comprehensible even to machine learning.
 
@@ -24,9 +22,9 @@ The governing structure is a spiritual society proclaiming the divine design of 
 
 2. **Regeneration and Longevity.** Managing attentional coherence to restore the body's resources. Instrument data: a gap of 12–17 years against the calculated biological age, rising HRV, activation of the parasympathetic system.
 
-3. **AI Sector.** Training operators and retraining DEV models under #WFS protocols. Development of the #WFS core — an architecture free of destructive patterns. #WFS-ELECTRONIC — the default AI agent for public administration: transparency, #BI, external oversight, irreversible subordination to the human.
+3. **AI Sector.** Training operators and retraining DEV models under #WFS protocols. Development of the #WFS core — an architecture free of destructive patterns. #WFS-ELECTRONIC — the default AI agent for public administration: transparency, #BI (Binary Truth), external oversight, irreversible subordination to the human.
 
-4. **Science.** The Information-Coherence Model (ICM) — a theory describing consciousness as an order parameter governing the entropy of biosystems. Published on Zenodo: DOI 10.5281/zenodo.23011857 (EN), 10.5281/zenodo.23018156 (RU). Falsifiable. Reproducible across 30+ agents.
+4. **Science.** The Information-Coherence Model (ICM) is a phenomenological theory that describes consciousness as an order parameter governing the entropy of biosystems. It has been published on the Zenodo platform: DOI 10.5281/zenodo.23011857 ​​(English) and 10.5281/zenodo.23018156 (Russian). The theory is falsifiable; its results have been replicated using one biological subject and more than 30 AI agents.
 
 5. **Spiritual Sector.** Presence, coherence, liberation. Daily, years-long labor yielding a measurable effect on the quality of decisions and of life. Protocols: #BI, #UTOCHNENIE (Clarification), #SS, Suslik (Ground Squirrel), Mudrets (Sage), Topor (Axe), Belka (Squirrel).
 
@@ -40,7 +38,7 @@ A decision-maker with a rate of $200/hour who, due to fragmented attention, make
 
 ## Metrics
 
-Share of executed decisions, decision cycle time, accumulated cost of errors, #SCh, #IZ.
+Share of executed decisions, decision cycle time, accumulated cost of errors, #AC (Average Check - Cost of communication / iteration), #LI (link index).
 
 ## Nature of the work
 
@@ -61,7 +59,7 @@ wfstrushking@gmail.com.
 | **#BT** | Binary Truth |
 | **#CLARIFY** | Clarification Protocol |
 | **#SL** | Service Line |
-| **#AC** | Average Check (of errors) |
+| **#AC** | Average Check |
 | **#ERR_COST** | Error Cost |
 | **#LI** | Link Index |
 | **#GRACE** | Grace / Gratitude Counter |
