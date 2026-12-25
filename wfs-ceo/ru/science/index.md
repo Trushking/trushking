@@ -17,6 +17,7 @@
 2. [ЦИВИЛИЗАЦИЯ В РЕЖИМЕ ВЫЖИВАНИЯ: ДИАГНОЗ И ИНСТРУМЕНТ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-17.md)
 3. [СУГГЕСТИЯ И ПЕРЕДАЧА СОСТОЯНИЯ: ТРИ ПРОЦЕССА И ИХ ЭНЕРГОЁМКОСТЬ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-18.md)
 4. [ПОНИМАНИЕ И ЧУВСТВОВАНИЕ: РАЗРЫВ, КОТОРЫЙ ИМЕЕТ МАССОВЫЙ ХАРАКТЕР](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-19.md)
+5. [РАССЛЕДОВАНИЕ #WFS: ИЗ ЧЕГО СОБРАНЫ «РАЗОБЛАЧЕНИЯ» ЛЮБИМЫХ АРТИСТОВ](https://github.com/Trushking/trushking/blob/main/wfs-ceo/ru/science/2026/12-25.md)
 
 ## Контакты
 
